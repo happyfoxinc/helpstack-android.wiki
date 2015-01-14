@@ -1,4 +1,4 @@
-Have you made something awesome with HelpStack? This is the place to show off your creation with a link, your name and a brief description. Here are some cool things that other people have made:
+Have you made something awesome with HelpStack? This is the place to show off your creation with a link, your name and a brief description. Here are some cool things that people have made:
 
 #Apps
 
