@@ -1,1 +1,1 @@
-Welcome to the helpstack-android wiki!
+Welcome to the HelpStack wiki!
