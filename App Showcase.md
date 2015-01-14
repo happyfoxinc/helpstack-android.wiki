@@ -2,6 +2,6 @@ Have you made something awesome with HelpStack? This is the place to show off yo
 
 #Apps
 
-- [HappyFox Android app](https://play.google.com/store/apps/details?id=com.tenmiles.happyfox) by [HappyFox website](http://happyfox.com/): A cloud-based customer support software.
+- [HappyFox Android app](https://play.google.com/store/apps/details?id=com.tenmiles.happyfox) by [HappyFox](http://happyfox.com/): A cloud-based customer support software.
 
 
