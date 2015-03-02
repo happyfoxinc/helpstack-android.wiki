@@ -1,10 +1,10 @@
 Below is the list of parameters you can configure to change the looks of HelpStack:
 
 **Main List View** 
- <img src="https://raw.githubusercontent.com/happyfoxinc/helpstack-android/master/Images/mainlist_style.png" alt="HelpStackthemes" title="screenshots">
+ <img src="https://raw.githubusercontent.com/happyfoxinc/helpstack-android/master/Images/mainlist_style.png" alt="HelpStackthemes" title="Main List View screenshot">
  
 **Issue Details View**
- <img src="https://raw.githubusercontent.com/happyfoxinc/helpstack-android/master/Images/issuedetail_style.png" alt="HelpStackthemes" title="screenshots">
+ <img src="https://raw.githubusercontent.com/happyfoxinc/helpstack-android/master/Images/issuedetail_style.png" alt="HelpStackthemes" title="Issue Detail screenshot">
 
 
 - **hs_backgroundStyle** - Background of all screens
