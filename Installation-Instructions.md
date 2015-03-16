@@ -16,7 +16,7 @@
           jcenter()
         }
         
-2. Add *com.tenmiles:helpstack:1.0* as a dependency in the same build.gradle
+2. Add *com.tenmiles:helpstack:1.1.2* as a dependency in the same build.gradle
         
         dependencies {
           compile 'com.tenmiles:helpstack:1.1.2'
@@ -25,6 +25,6 @@
 
 - **[Issue]: Duplicate files copied in APK**: This happens due to library version-mismatch. To avoid using the library from HelpStack, exclude it when you add the dependency. For example:
 
-        compile ('com.tenmiles:helpstack:1.0') {
+        compile ('com.tenmiles:helpstack:1.1.2') {
           exclude group: 'org.apache.httpcomponents', module: 'httpmime'
         }
