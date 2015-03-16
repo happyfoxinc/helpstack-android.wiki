@@ -19,7 +19,7 @@
 2. Add *com.tenmiles:helpstack:1.0* as a dependency in the same build.gradle
         
         dependencies {
-          compile 'com.tenmiles:helpstack:1.0'
+          compile 'com.tenmiles:helpstack:1.1.2'
         }
 
 
