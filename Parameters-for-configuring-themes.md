@@ -1,9 +1,9 @@
 Below is the list of parameters you can configure to change the looks of HelpStack:
 
-**Main List View** 
+### i. Main List View
  <img src="https://raw.githubusercontent.com/happyfoxinc/helpstack-android/master/Images/mainlist_style.png" alt="HelpStackthemes" title="Main List View screenshot">
  
-**Issue Details View**
+### ii. Issue Details View
  <img src="https://raw.githubusercontent.com/happyfoxinc/helpstack-android/master/Images/issuedetail_style.png" alt="HelpStackthemes" title="Issue Detail screenshot">
 
 
@@ -25,7 +25,7 @@ Below is the list of parameters you can configure to change the looks of HelpSta
 
 Override the styles specified in **/values/hs_custom_theme.xml** 
 
-##### Icons and Images
+### iii. Icons and Images
 
   All the icons used in the HelpStack UI are defined under **Drawables** in the **hs_custom_theme.xml** file. In order to include your own icons, download and add the icons in your applications resources, and override the drawables specified in the theme for the UI to take up your own icons.
   
