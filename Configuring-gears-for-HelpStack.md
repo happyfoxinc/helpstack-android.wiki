@@ -85,9 +85,20 @@ The token can be found in your Zendesk account under Settings > Channels > API. 
 ##### iv. Email:
 *Email address* and *Articles in xml format*
 
-
-    HSEmailGear emailGear = new HSEmailGear( 
+    public class HSApplication extends Application {
+      HSHelpStack helpStack;
+      
+      @Override
+      public void onCreate() {
+        super.onCreate();
+        
+        helpStack = HSHelpStack.getInstance(this); // Get the HSHelpStack instance
+      
+        HSEmailGear emailGear = new HSEmailGear( 
                 "example@happyfox.com",
                 R.xml.articles);
-                
-   
+
+        helpStack.setGear(emailGear); // Set the Gear
+      }
+    }
+
