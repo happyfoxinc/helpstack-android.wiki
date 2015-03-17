@@ -80,4 +80,14 @@ The token can be found in your Zendesk account under Settings > Channels > API. 
         helpStack.setGear(deskGear); // Set the Gear
       }
     }
+
+
+##### iv. Email:
+*Email address* and *Articles in xml format*
+
+
+    HSEmailGear emailGear = new HSEmailGear( 
+                "example@happyfox.com",
+                R.xml.articles);
+                
    
